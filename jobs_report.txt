@@ -1,10 +1,11 @@
-Report generated on: 04 Dec 2026, 01:15 PM UTC
+Report generated on: 07 Dec 2026, 07:10 AM UTC
 
-Total Job Listings Found for Daten Technology Solutions : 76
+Total Job Listings Found for Daten Technology Solutions : 77
 
-================ INDIA JOBS : 59 ================
+================ INDIA JOBS : 60 ================
 
 TITLE                                                                  OPENINGS        MODE            EXPERIENCE     
+Sr Application Support Engineer                                        7               Noida/Hybrid    3-7 Years      
 Senior Software Engineer – JAVA + AI                                   15              Hybrid          8-12 Years     
 Software Engineer ll- JAVA + AI                                        15              Hybrid          3-5 Years      
 Technical Product Owner – Order Orchestration (AI-Accelerated)         5               Hybrid          5-10 Years     
