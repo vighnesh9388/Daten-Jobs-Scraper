@@ -26,13 +26,15 @@ View the latest live metrics here: `jobs_report.txt`
 <!-- REPORT_START -->
 
 ```text
-Report generated on: 18 Dec 2026, 04:40 AM UTC
+Report generated on: 21 Dec 2026, 04:47 AM UTC
 
-Total Job Listings Found for Daten Technology Solutions : 78
+Total Job Listings Found for Daten Technology Solutions : 82
 
-================ INDIA JOBS : 61 ================
+================ INDIA JOBS : 63 ================
 
 TITLE                                                                  OPENINGS        MODE            EXPERIENCE     
+ServiceNow Senior Systems Analyst                                      8               Hyderabad/Hybrid -10 Years      
+QA Automation Tester – ServiceNow                                      7               Noida/Hybrid    5-10 Years     
 Salesforce Service Cloud Developer                                     7               Noida/Hybrid    5-10 Years     
 Sr Application Support Engineer                                        7               Noida/Hybrid    3-7 Years      
 Senior Software Engineer – JAVA + AI                                   15              Hybrid          8-12 Years     
@@ -95,9 +97,11 @@ Google Cloud Operations Engineer                                       3        
 Data Engineer                                                          5               Remote          5-10 Years     
 Data Analyst                                                           5               Remote          5-10 Years     
 
-================ USA JOBS : 12 ================
+================ USA JOBS : 14 ================
 
 TITLE                                                                  OPENINGS        MODE            EXPERIENCE     
+Lead ServiceNow Developer                                              8               On site         5-10 Years     
+Scrum Master                                                           10              On site         5-8 Years      
 Production Support Engineer – Amdocs Optima                            1               On site         4-10 Years     
 Cloud Infrastructure & Platform Engineer                               1               On site         5-10 Years     
 BSS Solutions Architect                                                1               On site         8-15 Years     
