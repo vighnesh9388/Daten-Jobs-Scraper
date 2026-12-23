@@ -26,9 +26,9 @@ View the latest live metrics here: `jobs_report.txt`
 <!-- REPORT_START -->
 
 ```text
-Report generated on: 21 Dec 2026, 04:47 AM UTC
+Report generated on: 23 Dec 2026, 05:25 AM UTC
 
-Total Job Listings Found for Daten Technology Solutions : 82
+Total Job Listings Found for Daten Technology Solutions : 83
 
 ================ INDIA JOBS : 63 ================
 
@@ -97,9 +97,10 @@ Google Cloud Operations Engineer                                       3        
 Data Engineer                                                          5               Remote          5-10 Years     
 Data Analyst                                                           5               Remote          5-10 Years     
 
-================ USA JOBS : 14 ================
+================ USA JOBS : 15 ================
 
 TITLE                                                                  OPENINGS        MODE            EXPERIENCE     
+Boomi Integration Engineer – Managed File Transfer (MFT) & B2B/EDI Integration 8               On site         5-10 Years     
 Lead ServiceNow Developer                                              8               On site         5-10 Years     
 Scrum Master                                                           10              On site         5-8 Years      
 Production Support Engineer – Amdocs Optima                            1               On site         4-10 Years     
